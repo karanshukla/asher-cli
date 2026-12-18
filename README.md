@@ -74,7 +74,7 @@ On first run, type `/login` at the command prompt. Your credentials are saved to
 
 To sign out: `/logout`
 
-The keyring is the only place an installed copy reads credentials from. Working from a clone, you can use `.env` instead by opting into dev mode (see [Development](#development)).
+The keyring is the only place an installed copy reads credentials from. Working from a clone, you can use `.env` instead by opting into dev mode (see [Dev Setup](#dev-setup)).
 
 ## Commands
 
